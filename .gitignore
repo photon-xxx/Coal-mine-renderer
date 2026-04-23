@@ -1,0 +1,12 @@
+build/
+cmake-build-*/
+.idea/
+output/*.png
+*.exe
+*.obj
+*.lib
+*.exp
+*.pdb
+*.ilk
+.vs/
+CMakeSettings.json
